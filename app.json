@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "AuthVault",
+    "slug": "AuthVault",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#121212"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.benzps.authvault",
+      "infoPlist": {
+        "NSCameraUsageDescription": "AuthVault needs camera access to scan QR codes for 2FA setup.",
+        "NSFaceIDUsageDescription": "AuthVault uses FaceID to secure your 2FA tokens."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#121212"
+      },
+      "package": "com.benzps.authvault",
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow AuthVault to access your camera to scan QR codes."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2422324a-f4dc-475d-b09a-53eb59f7239b"
+      }
+    }
+  }
+}
